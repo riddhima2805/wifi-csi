@@ -4,8 +4,8 @@ Predicts 17 body joints (x, y) from wifi channel state information, with no came
 
 ## Pipeline
 
-    raw CSI (.mat) -> preprocess.py (SciPy) -> cached npz -> windows of T frames
-        -> per-frame ResNet encoder -> BiGRU over time -> 17 x 2 joints per frame
+    raw CSI -> preprocess.py -> cached npz -> windows of T frames
+        -> per frame ResNet encoder -> BiGRU over time -> 17 x 2 joints per frame
 
 ### Signal preprocessing (csi_pose/preprocess.py)
 
